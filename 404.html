@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Te organizo la Feria</title>
+<meta name="description" content="Música en directo, DJ y sonido para casetas de la Feria de Sevilla. Nos adaptamos a tu presupuesto.">
+<link rel="canonical" href="https://teorganizolaferia.com/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://teorganizolaferia.com/"><meta property="og:title" content="Te organizo la Feria">
+<meta property="og:description" content="Música en directo, DJ y sonido para tu caseta. ¿Disfrutas la Feria o la trabajas?"><meta property="og:image" content="https://teorganizolaferia.com/img/portada.jpg"><meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='17' fill='%23f4b73b'/%3E%3Cpath d='M3 20c9-5 9 5 17 0s9 5 17 0' fill='none' stroke='%23a8141f' stroke-width='4'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;800&family=Yeseva+One&display=swap">
+<style>
+/* Portada encendida, toldo de caseta y albero. Una sola paleta en ambos temas. */
+:root,:root[data-theme]{color-scheme:light;--rojo:#a8141f;--rojo2:#7c0c16;--albero:#f4b73b;--verde:#0f6b45;--noche:#160a0b;--papel:#fff;--tinta:#2a1214}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--papel);color:var(--tinta);font:17px/1.55 Mulish,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Yeseva One",Georgia,serif;font-weight:400;line-height:1.07;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,5vw,46px)}h3{font-size:23px}p{margin:.6em 0;max-width:62ch}
+img{display:block;max-width:100%}a{color:inherit}
+.b{padding:clamp(40px,6vw,76px) max(5vw,16px)}.b>*{max-width:1180px;margin-inline:auto}
+.toldo{height:44px;--c:var(--rojo);background:repeating-linear-gradient(90deg,var(--c) 0 28px,#fff 28px 56px);-webkit-mask:radial-gradient(circle 14px at 14px 30px,#000 98%,#0000) 0 0/28px 100%,linear-gradient(#000 0 0) 0 0/100% 30px no-repeat;mask:radial-gradient(circle 14px at 14px 30px,#000 98%,#0000) 0 0/28px 100%,linear-gradient(#000 0 0) 0 0/100% 30px no-repeat}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border:0;border-radius:8px;background:var(--rojo);color:#fff;font:800 17px Mulish,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--rojo2)}.btn.a{background:var(--albero);color:var(--noche)}.btn.a:hover{background:#ffca5c}
+:focus-visible{outline:3px solid var(--verde);outline-offset:3px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--rojo);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:8px max(5vw,16px)}
+.logo{display:flex;align-items:center;font:400 clamp(17px,4.4vw,25px)/1 "Yeseva One",Georgia,serif;text-decoration:none;white-space:nowrap;min-height:44px}
+.logo svg{height:1.95em;width:auto;margin:-.1em .02em 0}
+nav{display:flex;gap:4px}nav a{padding:11px 12px;font-weight:800;font-size:15px;text-decoration:none;border-radius:6px}
+nav a:hover,nav a[aria-current]{background:var(--rojo2)}
+@media(max-width:700px){nav a:not(:last-child){display:none}}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="faro" viewBox="0 0 40 52"><path d="M20 0v7" stroke="#fff" stroke-width="2"/><rect x="13" y="6" width="14" height="5" rx="1.5" fill="#160a0b"/><ellipse cx="20" cy="28" rx="18" ry="18" fill="#f4b73b"/><path d="M20 10v36M20 10C6 16 6 40 20 46M20 10c14 6 14 30 0 36M20 10C-3 17-3 39 20 46M20 10c23 7 23 29 0 36" fill="none" stroke="#c9801a" stroke-width="1.6"/><path d="M2 28c9-5 9 5 18 0s9 5 18 0" fill="none" stroke="#a8141f" stroke-width="3"/><rect x="14" y="45" width="12" height="4" rx="1.5" fill="#160a0b"/></symbol></svg>
+<header>
+  <a class="logo" href="#inicio" aria-label="Te organizo la Feria, inicio">Te organiz<svg viewBox="0 0 40 52" aria-hidden="true"><use href="#faro"/></svg>&nbsp;la Feria</a>
+  <nav><a href="#caseta">Tengo caseta</a><a href="#proveedor">Trabajo la Feria</a><a href="#contacto">Contacto</a></nav>
+</header>
+
+<main id="v-inicio">
+<style>
+.hero{position:relative;background:#050203;color:#fff;isolation:isolate}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0502031a 25%,#050203d9 72%)}
+.hero>div{display:flex;flex-direction:column;justify-content:flex-end;min-height:min(790px,calc(100vh - 60px));padding:46vh max(5vw,16px) 30px;max-width:1300px;margin:auto}
+.hero h1{font-size:clamp(35px,7vw,64px);text-shadow:0 2px 18px #000}
+.puertas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.puertas a{display:block;padding:20px 22px;border-radius:10px;text-decoration:none;background:var(--rojo);color:#fff;transition:transform .15s}
+.puertas a+a{background:var(--albero);color:var(--noche)}.puertas a:hover{transform:translateY(-4px)}
+.puertas b{display:block;font:400 clamp(24px,3.6vw,34px)/1.1 "Yeseva One",Georgia,serif}.puertas span{display:block;margin-top:6px;line-height:1.4}
+@media(max-width:620px){.puertas{grid-template-columns:1fr;gap:10px}.puertas a{padding:15px 18px}.hero>div{padding-top:36vh}.hero>img{height:62%;object-position:50% 30%}}
+</style>
+<section class="hero"><img src="/img/portada.jpg" alt="Portada de la Feria de Sevilla iluminada de noche"><div>
+  <h1>¿Disfrutas la Feria o la trabajas?</h1>
+  <div class="puertas">
+    <a href="#caseta"><b>La disfruto</b><span>Tengo caseta y busco música y sonido.</span></a>
+    <a href="#proveedor"><b>La trabajo</b><span>Soy grupo, DJ, empresa de sonido o técnico.</span></a>
+  </div>
+</div></section>
+
+<style>
+.anos{display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,5vw,64px);align-items:center}
+.anos strong{font:400 clamp(92px,17vw,190px)/.85 "Yeseva One",Georgia,serif;color:var(--rojo)}
+@media(max-width:620px){.anos{grid-template-columns:1fr}}
+</style>
+<section class="b" style="background:var(--albero)"><div class="anos"><strong>+20</strong><div>
+  <h2>años organizando servicios integrales para la Feria de Sevilla</h2>
+  <p>Somos Grande Eventos y Música y conocemos el Real por dentro. Danos la oportunidad de poner la música y el sonido de tu caseta, con un único teléfono al que llamar toda la semana.</p></div></div></section>
+
+<style>.foto{height:clamp(260px,46vw,540px);background:var(--noche)}.foto img{width:100%;height:100%;object-fit:cover}</style>
+<div class="foto"><img src="/img/noche.jpg" alt="Calle del Real de noche, con las guirnaldas de luces encendidas" loading="lazy" style="object-position:50% 45%"></div>
+</main>
+
+<main id="v-caseta" hidden>
+<style>
+.duo{display:grid;grid-template-columns:1.15fr 1fr;background:var(--rojo);color:#fff}.duo>div{padding:clamp(30px,5vw,70px) max(5vw,16px);align-self:center}
+.duo h1{font-size:clamp(34px,5vw,54px)}.duo img{width:100%;height:100%;min-height:300px;max-height:560px;object-fit:cover}
+@media(max-width:760px){.duo{grid-template-columns:1fr}.duo img{order:-1;max-height:280px;min-height:0}}
+.packs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:28px;border-top:3px solid var(--tinta)}
+.packs>div{padding:20px 20px 8px 0}.packs>div+div{padding-left:20px;border-left:1px solid #2a121433}.packs p{margin:.5em 0}
+@media(max-width:900px){.packs{grid-template-columns:1fr 1fr}.packs>div:nth-child(3){padding-left:0;border-left:0}}
+@media(max-width:560px){.packs{grid-template-columns:1fr}.packs>div,.packs>div+div{padding:16px 0;border-left:0;border-bottom:1px solid #2a121433}}
+.facil{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;list-style:none;margin:28px 0 0;padding:0}.facil li{border-top:2px solid var(--albero);padding-top:14px}.facil p{margin:.4em 0}@media(max-width:700px){.facil{grid-template-columns:1fr;gap:16px}}
+</style>
+<section class="duo"><div><h1>Tu caseta, con música y buen sonido</h1><p>Dinos qué días, a qué horas y con qué presupuesto cuentas. Te proponemos artistas y equipo a esa medida, y tú contratas lo que quieras.</p><a class="btn a" href="#caseta-form" data-a="f-caseta">Pedir propuesta</a></div><img src="/img/casetas.jpg" alt="Casetas de la Feria con toldos de rayas y paseo de caballos"></section>
+<div class="toldo"></div>
+<section class="b"><div><h2>Contrata solo lo que te haga falta</h2><div class="packs">
+  <div><h3>Solo música</h3><p>Grupo, solista o DJ para los pases que elijas. Tú pones el equipo.</p></div>
+  <div><h3>Solo sonido</h3><p>Equipo, montaje y técnico para los artistas que ya tienes.</p></div>
+  <div><h3>Música y sonido</h3><p>Artistas y equipo coordinados. Llegan, prueban y tocan.</p></div>
+  <div><h3>Semana completa</h3><p>Producción artística y técnica: programación por días, equipo fijo y una persona de contacto.</p></div>
+</div></div></section>
+
+<section class="b" style="background:var(--verde);color:#fff"><div><h2>Tú abres la caseta. Del resto nos encargamos nosotros</h2><ul class="facil">
+  <li><h3>Altas de los artistas</h3><p>Gestionamos el alta en la Seguridad Social, en el régimen de artistas, para los días que actúen.</p></li>
+  <li><h3>Montaje y pruebas</h3><p>El equipo llega montado y probado antes del primer pase.</p></li>
+  <li><h3>Una sola persona</h3><p>Hablas siempre con nosotros: horarios, cambios y cualquier imprevisto.</p></li>
+</ul></div></section>
+
+<style>
+.cart{display:grid;grid-template-columns:1fr 1.5fr;gap:clamp(24px,5vw,60px);align-items:start}@media(max-width:760px){.cart{grid-template-columns:1fr}}
+.dest{background:var(--albero);color:var(--noche);padding:26px;border-radius:10px}.dest h3{font-size:32px}
+.lista{list-style:none;margin:16px 0 0;padding:0}.lista li{display:grid;grid-template-columns:minmax(0,11em) 1fr;gap:4px 18px;padding:14px 0;border-top:1px solid #ffffff40}.lista b{font:400 21px/1.2 "Yeseva One",Georgia,serif}
+@media(max-width:480px){.lista li{grid-template-columns:1fr}}
+</style>
+<section class="b" style="background:var(--noche);color:#fff"><div class="cart">
+  <div class="dest"><h3>Calle Botica</h3><p>Versiones de canciones de siempre y de ahora, en clave de rumba. Más de 2.000 conciertos a sus espaldas.</p></div>
+  <div><h2>Qué puede sonar en tu caseta</h2><ul class="lista" id="estilos"></ul><p>Pide tu propuesta y te mandamos los artistas disponibles para tus días, con vídeo. La contratación la llevamos nosotros.</p></div>
+</div></section>
+
+<style>
+.form{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px;margin-top:24px}.form>.w{grid-column:1/-1}@media(max-width:620px){.form{grid-template-columns:1fr}}
+.form label.c,.form legend{display:block;font-weight:800;margin-bottom:6px;padding:0}
+.form input:not([type=checkbox]),.form select,.form textarea{width:100%;min-height:50px;padding:11px 13px;border:2px solid #2a121466;border-radius:8px;background:#fff;color:var(--tinta);font:16px Mulish,sans-serif}
+.form textarea{min-height:104px}fieldset{border:0;margin:0;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips label{position:relative;cursor:pointer}.chips input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chips span{display:flex;align-items:center;min-height:46px;padding:8px 16px;border:2px solid #2a121466;border-radius:8px;background:#fff;font-weight:600}
+.chips input:checked+span{background:var(--verde);border-color:var(--verde);color:#fff}.chips input:focus-visible+span{outline:3px solid var(--rojo);outline-offset:2px}
+.ok{display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.45}.ok input{flex:none;width:24px;height:24px;margin:0;accent-color:var(--verde)}
+.listo{margin-top:22px;padding:24px;border-radius:10px;background:var(--verde);color:#fff}.listo pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 Mulish,sans-serif;background:#0003;padding:14px;border-radius:8px}.listo .btn{margin:0 8px 8px 0}
+</style>
+<section class="b" id="f-caseta"><div><h2>Pide tu propuesta</h2><p>Un minuto. Con el nombre, el teléfono y los días nos basta para empezar.</p>
+<form class="form" data-t="Caseta que busca servicio" data-tipo="caseta"><input name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;min-height:0;padding:0">
+  <div><label class="c" for="c-nom">Tu nombre</label><input id="c-nom" data-n="Nombre" autocomplete="name" required></div>
+  <div><label class="c" for="c-tel">Teléfono</label><input id="c-tel" data-n="Teléfono" type="tel" autocomplete="tel" required></div>
+  <div><label class="c" for="c-cas">Caseta, calle y número</label><input id="c-cas" data-n="Caseta"></div>
+  <div><label class="c" for="c-pre">Presupuesto orientativo</label><select id="c-pre" data-n="Presupuesto"><option value="">Prefiero que me orientéis</option><option>Hasta 500 €</option><option>De 500 a 1.500 €</option><option>De 1.500 a 3.000 €</option><option>Más de 3.000 €</option></select></div>
+  <fieldset class="w"><legend>¿Qué necesitas?</legend><div class="chips" data-n="Necesita" data-p="c-q" data-o="Grupo en directo|DJ|Equipo de sonido|Técnico de sonido|Iluminación|Semana completa"></div></fieldset>
+  <fieldset class="w"><legend>¿Qué días? Feria 2027</legend><div class="chips dias" data-n="Días" data-p="c-d"></div></fieldset>
+  <div><label class="c" for="c-mail">Correo</label><input id="c-mail" data-n="Correo" type="email" autocomplete="email"></div>
+  <div class="w"><label class="c" for="c-com">Horarios y lo que quieras contarnos</label><textarea id="c-com" data-n="Detalles"></textarea></div>
+  <label class="ok w"><input id="c-ok" type="checkbox" required><span>Acepto que usen mis datos para responder a esta petición. <a href="#privacidad">Privacidad</a></span></label>
+  <div class="w"><button class="btn">Enviar mi petición</button></div>
+</form></div></section>
+</main>
+
+<main id="v-proveedor" hidden>
+<section class="duo" style="background:var(--albero);color:var(--noche)"><div><h1>Trabaja la Feria con nosotros</h1><p>Buscamos grupos con ganas de tocar en el Real y empresas de sonido y técnicos para sonorizar casetas. Tú pones el oficio; nosotros buscamos la caseta.</p><a class="btn" href="#f-proveedor" data-a="f-proveedor">Apuntarme</a></div><img src="/img/flamencas.jpg" alt="Grupo de flamencas ante las casetas, bajo los farolillos" style="object-position:50% 72%"></section>
+<div class="toldo" style="--c:var(--verde)"></div>
+<style>.pasos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin:26px 0 0;padding:0;list-style:none}.pasos li{border-top:6px solid var(--verde);padding-top:14px}.pasos p{margin:.4em 0}@media(max-width:700px){.pasos{grid-template-columns:1fr;gap:18px}}</style>
+<section class="b"><div><h2>Así funciona</h2><ol class="pasos">
+  <li><h3>Te apuntas</h3><p>Nos cuentas qué haces, tu caché o tarifa y los días que tienes libres.</p></li>
+  <li><h3>Te ofrecemos</h3><p>Enseñamos tu trabajo a las casetas y te tenemos en cuenta para otros eventos durante el año. Tu teléfono y tu correo no se publican.</p></li>
+  <li><h3>Cierras con nosotros</h3><p>Si hay caseta para ti, te llamamos con día, hora y condiciones. Si actúas contratado, gestionamos tu alta en el régimen de artistas; si eres autónomo, facturas.</p></li>
+</ol><p style="margin-top:28px"><b>No es solo para la Feria.</b> Al apuntarte entras en nuestro portafolio profesional y podemos llamarte para otros trabajos en los que te necesitemos. Te das de baja cuando quieras: nos lo pides y te quitamos.</p></div></section>
+<section class="b" id="f-proveedor" style="background:#f6ead2"><div><h2>Apúntate como proveedor</h2>
+<form class="form" data-t="Alta de proveedor" data-tipo="proveedor"><input name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;min-height:0;padding:0">
+  <fieldset class="w"><legend>¿Qué eres?</legend><div class="chips" data-n="Perfil" data-p="p-q" data-o="Grupo o solista|DJ|Empresa de sonido|Técnico de sonido|Iluminación"></div></fieldset>
+  <div><label class="c" for="p-art">Nombre artístico o de la empresa</label><input id="p-art" data-n="Nombre artístico o empresa" autocomplete="organization" required></div>
+  <div><label class="c" for="p-nom">Persona de contacto</label><input id="p-nom" data-n="Contacto" autocomplete="name" required></div>
+  <div><label class="c" for="p-tel">Teléfono</label><input id="p-tel" data-n="Teléfono" type="tel" autocomplete="tel" required></div>
+  <div><label class="c" for="p-mail">Correo</label><input id="p-mail" data-n="Correo" type="email" autocomplete="email"></div>
+  <div><label class="c" for="p-cache">Caché o tarifa orientativa, sin IVA</label><input id="p-cache" data-n="Caché o tarifa"></div>
+  <div><label class="c" for="p-web">Enlace a vídeo, Instagram o web</label><input id="p-web" data-n="Enlace" inputmode="url" placeholder="instagram.com/tugrupo"></div>
+  <fieldset class="w"><legend>¿Qué días tienes libres? Feria 2027</legend><div class="chips dias" data-n="Días libres" data-p="p-d"></div></fieldset>
+  <div class="w"><label class="c" for="p-com">Tu estilo y componentes, o el equipo que tienes</label><textarea id="p-com" data-n="Descripción"></textarea></div>
+  <label class="ok w"><input id="p-ok" type="checkbox" required><span>Acepto entrar en el portafolio profesional de Grande Eventos y Música: que guarden mis datos para ofrecerme trabajo en la Feria y en otros eventos, y que enseñen mi trabajo a posibles clientes, sin mi contacto. Puedo darme de baja cuando quiera. <a href="#privacidad">Privacidad</a></span></label>
+  <div class="w"><button class="btn">Darme de alta</button></div>
+</form></div></section>
+</main>
+
+<main id="v-contacto" hidden>
+<section class="b"><div><h2>Habla con Grande Eventos y Música</h2><p>Escríbenos por WhatsApp al <a href="https://wa.me/34699652218"><b>699 65 22 18</b></a>, por correo a <a href="mailto:hola@teorganizolaferia.com">hola@teorganizolaferia.com</a> o déjanos aquí el mensaje.</p>
+<form class="form" data-t="Consulta desde la web" data-tipo="contacto"><input name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;min-height:0;padding:0">
+  <div><label class="c" for="k-nom">Tu nombre</label><input id="k-nom" data-n="Nombre" autocomplete="name" required></div>
+  <div><label class="c" for="k-tel">Teléfono</label><input id="k-tel" data-n="Teléfono" type="tel" autocomplete="tel" required></div>
+  <div class="w"><label class="c" for="k-mail">Correo</label><input id="k-mail" data-n="Correo" type="email" autocomplete="email"></div>
+  <div class="w"><label class="c" for="k-msg">Mensaje</label><textarea id="k-msg" data-n="Mensaje" required></textarea></div>
+  <label class="ok w"><input id="k-ok" type="checkbox" required><span>Acepto que usen mis datos para responderme. <a href="#privacidad">Privacidad</a></span></label>
+  <div class="w"><button class="btn">Enviar mensaje</button></div>
+</form></div></section>
+</main>
+
+<main id="v-privacidad" hidden>
+<section class="b"><div><h2>Privacidad y créditos</h2>
+<p><b>Titular:</b> Guillermo Grande Gil. <b>Nombre comercial:</b> Grande Eventos y Música. Espartinas (Sevilla). Correo: <a href="mailto:hola@teorganizolaferia.com">hola@teorganizolaferia.com</a>. Teléfono: 699 65 22 18.</p>
+<p>Los datos que escribes aquí los recibe Grande Eventos y Música y se guardan en una base de datos alojada en Cloudflare. Si nos escribes por WhatsApp o a <a href="mailto:hola@teorganizolaferia.com">hola@teorganizolaferia.com</a>, también nos llegan por ahí. Se usan solo para responderte o, si eres proveedor, para ofrecerte trabajo en la Feria y en otros eventos, como parte de nuestro portafolio profesional. No publicamos teléfonos ni correos.</p>
+<p>Puedes pedir en cualquier momento ver, corregir o borrar tus datos, o salir del portafolio, escribiendo al 699 65 22 18 o a <a href="mailto:hola@teorganizolaferia.com">hola@teorganizolaferia.com</a>.</p>
+<h3 style="margin-top:32px">Fotografías</h3>
+<p>De Wikimedia Commons, recortadas para esta web:</p>
+<ul id="cred"></ul></div></section>
+</main>
+
+<style>footer{background:var(--rojo2);color:#fff}footer .f{display:flex;flex-wrap:wrap;gap:18px 40px;justify-content:space-between;align-items:center}footer p{font-size:15px;margin:.3em 0}footer .logo{font-size:26px}</style>
+<div class="toldo"></div>
+<footer class="b"><div class="f"><div><a class="logo" href="#inicio">Te organiz<svg viewBox="0 0 40 52" aria-hidden="true"><use href="#faro"/></svg>&nbsp;la Feria</a><p>Un servicio de <b>Grande Eventos y Música</b>.</p></div>
+<div><a class="btn a" href="https://wa.me/34699652218">WhatsApp 699 65 22 18</a><p><a href="mailto:hola@teorganizolaferia.com">hola@teorganizolaferia.com</a></p><p><a href="#privacidad">Privacidad y créditos</a></p></div></div></footer>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+$('#estilos').innerHTML=[['Sevillanas y rumbas','Para bailar desde el primer pase.'],['Flamenco','Guitarra, cante y compás para la sobremesa.'],['Grupos de versiones','Lo que canta todo el mundo, para la tarde y la noche.'],['DJ','Para seguir cuando acaba el directo.']].map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('');
+const cc=v=>`https://creativecommons.org/licenses/${v}/`;
+$('#cred').innerHTML=[['Portada de la Feria, 2013','Agustín Macías','CC BY-SA 3.0','by-sa/3.0','Portada_Feria_de_Abril_2013.jpeg'],['El Real de noche, 2018','CarlosVdeHabsburgo','CC BY-SA 4.0','by-sa/4.0','Feria_de_Abril_2018_31.jpg'],['Casetas y caballos, 2018','Anual','CC BY-SA 4.0','by-sa/4.0','Feria2018009.jpg'],['Flamencas en el Real','EdTarwinski','CC BY 2.0','by/2.0','SevillaFeriaDeAbril10.jpg']].map(([t,a,l,u,f])=>`<li><a href="https://commons.wikimedia.org/wiki/File:${f}">${t}</a>, de ${a}, <a href="${cc(u)}">${l}</a></li>`).join('');
+const dias='Preferia|Lun 12 abril|Mar 13|Mié 14|Jue 15|Vie 16|Sáb 17|Dom 18';
+$$('.chips').forEach(c=>c.innerHTML=(c.dataset.o||dias).split('|').map((o,i)=>`<label><input type="checkbox" id="${c.dataset.p}${i}" value="${o}"><span>${o}</span></label>`).join(''));
+
+const vistas=['inicio','caseta','proveedor','contacto','privacidad'];
+const ver=()=>{const h=location.hash.slice(1),v=vistas.includes(h)?h:'inicio';
+  vistas.forEach(x=>$('#v-'+x).hidden=x!==v);
+  $$('nav a').forEach(a=>a.getAttribute('href')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  scrollTo(0,0)};
+addEventListener('hashchange',ver);ver();
+$$('[data-a]').forEach(a=>a.onclick=e=>{e.preventDefault();$('#'+a.dataset.a).scrollIntoView({behavior:'smooth'})});
+
+/* Cada envío se guarda en la base de datos. Si no se confirma, se avisa y queda WhatsApp como salida. */
+const API='https://api.teorganizolaferia.com/registro';
+const guardar=async o=>{const c=new AbortController(),t=setTimeout(()=>c.abort(),9000);
+  try{const r=await fetch(API,{method:'POST',signal:c.signal,headers:{'Content-Type':'application/json'},body:JSON.stringify(o)});return r.ok&&(await r.json()).ok===true}catch{return false}finally{clearTimeout(t)}};
+$$('form').forEach(f=>f.addEventListener('submit',async e=>{e.preventDefault();
+  const q=$('.chips',f),i1=q&&$('input',q);if(i1&&!$('input:checked',q)){i1.setCustomValidity('Marca al menos una opción');i1.reportValidity();q.onchange=()=>i1.setCustomValidity('');return}
+  const l=[f.dataset.t+' · Te organizo la Feria'],campos={};
+  $$('[data-n]',f).forEach(x=>{const v=x.matches('.chips')?$$('input:checked',x).map(i=>i.value).join(', '):x.value.trim();if(v){l.push(x.dataset.n+': '+v);campos[x.dataset.n]=v}});
+  const b=$('.w>button.btn',f),rot=b.textContent;b.disabled=true;b.textContent='Enviando…';
+  const ok=await guardar({tipo:f.dataset.tipo,campos,acepta:$('.ok span',f).textContent.trim(),_honey:$('[name=_honey]',f).value});
+  b.disabled=false;b.textContent=rot;
+  const t=l.join('\n');f.parentNode.querySelector('.listo')?.remove();
+  const d=document.createElement('div');d.className='listo';d.tabIndex=-1;
+  d.innerHTML=ok?'<h3>Recibido. Ya lo tenemos registrado</h3><p></p><a class="btn a" target="_blank" rel="noopener">Escribirnos también por WhatsApp</a>'
+    :'<h3>No hemos podido guardarlo</h3><p>Lo que has escrito sigue en el formulario. Prueba otra vez o mándanoslo por WhatsApp.</p><pre></pre><a class="btn a" target="_blank" rel="noopener">Enviar por WhatsApp</a>';
+  if(ok){$('p',d).textContent={caseta:'Miramos tus días y te llamamos con una propuesta.',proveedor:'Ya formas parte de nuestro portafolio. Te llamamos cuando haya trabajo que encaje contigo.',contacto:'Te respondemos lo antes posible.'}[f.dataset.tipo];f.reset()}else $('pre',d).textContent=t;
+  $('a',d).href='https://wa.me/34699652218?text='+encodeURIComponent(t);
+  f.after(d);d.focus();d.scrollIntoView({block:'center'})}));
+}
+</script>
+</body>
+</html>

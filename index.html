@@ -120,7 +120,7 @@ nav a:hover,nav a[aria-current]{background:var(--rojo2)}
 .form{display:grid;grid-template-columns:1fr 1fr;gap:18px 22px;margin-top:24px}.form>.w{grid-column:1/-1}@media(max-width:620px){.form{grid-template-columns:1fr}}
 .form label.c,.form legend{display:block;font-weight:800;margin-bottom:6px;padding:0}
 .form input:not([type=checkbox]),.form select,.form textarea{width:100%;min-height:50px;padding:11px 13px;border:2px solid #2a121466;border-radius:8px;background:#fff;color:var(--tinta);font:16px Mulish,sans-serif}
-.form textarea{min-height:104px}fieldset{border:0;margin:0;padding:0}
+.form textarea{min-height:104px}.form .sec{margin-top:14px;padding-top:18px;border-top:2px solid #2a121433}.form .nota{margin:6px 0 0;font-size:15px;line-height:1.4}.form .op{font-weight:400}fieldset{border:0;margin:0;padding:0}
 .chips{display:flex;flex-wrap:wrap;gap:8px}.chips label{position:relative;cursor:pointer}.chips input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
 .chips span{display:flex;align-items:center;min-height:46px;padding:8px 16px;border:2px solid #2a121466;border-radius:8px;background:#fff;font-weight:600}
 .chips input:checked+span{background:var(--verde);border-color:var(--verde);color:#fff}.chips input:focus-visible+span{outline:3px solid var(--rojo);outline-offset:2px}
@@ -147,21 +147,31 @@ nav a:hover,nav a[aria-current]{background:var(--rojo2)}
 <div class="toldo" style="--c:var(--verde)"></div>
 <style>.pasos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin:26px 0 0;padding:0;list-style:none}.pasos li{border-top:6px solid var(--verde);padding-top:14px}.pasos p{margin:.4em 0}@media(max-width:700px){.pasos{grid-template-columns:1fr;gap:18px}}</style>
 <section class="b"><div><h2>Así funciona</h2><ol class="pasos">
-  <li><h3>Te apuntas</h3><p>Nos cuentas qué haces, tu caché o tarifa y los días que tienes libres.</p></li>
+  <li><h3>Te apuntas</h3><p>Nos cuentas qué haces, tu caché, los días que tienes libres y dónde te podemos ver.</p></li>
   <li><h3>Te ofrecemos</h3><p>Enseñamos tu trabajo a las casetas y te tenemos en cuenta para otros eventos durante el año. Tu teléfono y tu correo no se publican.</p></li>
   <li><h3>Cierras con nosotros</h3><p>Si hay caseta para ti, te llamamos con día, hora y condiciones. Si actúas contratado, gestionamos tu alta en el régimen de artistas; si eres autónomo, facturas.</p></li>
 </ol><p style="margin-top:28px"><b>No es solo para la Feria.</b> Al apuntarte entras en nuestro portafolio profesional y podemos llamarte para otros trabajos en los que te necesitemos. Te das de baja cuando quieras: nos lo pides y te quitamos.</p></div></section>
-<section class="b" id="f-proveedor" style="background:#f6ead2"><div><h2>Apúntate como proveedor</h2>
+<section class="b" id="f-proveedor" style="background:#f6ead2"><div><h2>Apúntate como proveedor</h2><p>Cuanto más claro nos lo cuentes, más fácil es que una caseta te elija.</p>
 <form class="form" data-t="Alta de proveedor" data-tipo="proveedor"><input name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;min-height:0;padding:0">
   <fieldset class="w"><legend>¿Qué eres?</legend><div class="chips" data-n="Perfil" data-p="p-q" data-o="Grupo o solista|DJ|Empresa de sonido|Técnico de sonido|Iluminación"></div></fieldset>
   <div><label class="c" for="p-art">Nombre artístico o de la empresa</label><input id="p-art" data-n="Nombre artístico o empresa" autocomplete="organization" required></div>
   <div><label class="c" for="p-nom">Persona de contacto</label><input id="p-nom" data-n="Contacto" autocomplete="name" required></div>
   <div><label class="c" for="p-tel">Teléfono</label><input id="p-tel" data-n="Teléfono" type="tel" autocomplete="tel" required></div>
   <div><label class="c" for="p-mail">Correo</label><input id="p-mail" data-n="Correo" type="email" autocomplete="email"></div>
-  <div><label class="c" for="p-cache">Caché o tarifa orientativa, sin IVA</label><input id="p-cache" data-n="Caché o tarifa"></div>
-  <div><label class="c" for="p-web">Enlace a vídeo, Instagram o web</label><input id="p-web" data-n="Enlace" inputmode="url" placeholder="instagram.com/tugrupo"></div>
+  <h3 class="w sec">Que te podamos ver</h3>
+  <div><label class="c" for="p-web">Vídeo de YouTube o red social</label><input id="p-web" data-n="Enlace" inputmode="url" autocapitalize="none" placeholder="youtube.com/…" required aria-describedby="p-web-a"><p class="nota" id="p-web-a">Tiene que verse sin pedir permiso: nada de perfiles privados.</p></div>
+  <div><label class="c" for="p-web2">Otro enlace <span class="op">(opcional)</span></label><input id="p-web2" data-n="Otro enlace" inputmode="url" autocapitalize="none" placeholder="instagram.com/tugrupo"></div>
+  <h3 class="w sec">Tu caché</h3>
+  <p class="w nota">En euros, sin IVA. Los grupos y DJ, por actuación. Sonido, luces y técnicos, por jornada.</p>
+  <div><label class="c" for="p-min">Caché mínimo</label><input id="p-min" data-n="Caché mínimo" type="number" inputmode="numeric" min="1" step="1" required aria-describedby="p-min-a"><p class="nota" id="p-min-a">Por debajo de esto no vas.</p></div>
+  <div><label class="c" for="p-ido">Caché idóneo</label><input id="p-ido" data-n="Caché idóneo" type="number" inputmode="numeric" min="1" step="1" required aria-describedby="p-ido-a"><p class="nota" id="p-ido-a">Lo que te gustaría cobrar.</p></div>
   <fieldset class="w"><legend>¿Qué días tienes libres? Feria 2027</legend><div class="chips dias" data-n="Días libres" data-p="p-d"></div></fieldset>
-  <div class="w"><label class="c" for="p-com">Tu estilo y componentes, o el equipo que tienes</label><textarea id="p-com" data-n="Descripción"></textarea></div>
+  <h3 class="w sec">Qué haces</h3>
+  <div data-para="musica"><label class="c" for="p-num">¿Cuántos sois?</label><input id="p-num" data-n="Componentes" type="number" inputmode="numeric" min="1" step="1" required></div>
+  <div data-para="musica"><label class="c" for="p-eq">¿Lleváis equipo de sonido?</label><select id="p-eq" data-n="Equipo de sonido propio" required><option value="">Elige una opción</option><option>Sí, completo</option><option>Solo una parte</option><option>No</option></select></div>
+  <div class="w" data-para="musica"><label class="c" for="p-rep">Repertorio y estilo</label><textarea id="p-rep" data-n="Repertorio" required minlength="20" aria-describedby="p-rep-a"></textarea><p class="nota" id="p-rep-a">Qué estilo tocas, cinco o seis canciones que no fallan, cuánto dura cada pase y si tocas sevillanas.</p></div>
+  <div class="w" data-para="tecnica" hidden><label class="c" for="p-mat">Equipo y experiencia</label><textarea id="p-mat" data-n="Equipo y experiencia" required minlength="20" disabled aria-describedby="p-mat-a"></textarea><p class="nota" id="p-mat-a">Qué material tienes (marcas y potencia), para cuánta gente, si incluye técnico y montaje, y qué has sonorizado antes.</p></div>
+  <div class="w"><label class="c" for="p-com">Algo más que debamos saber <span class="op">(opcional)</span></label><textarea id="p-com" data-n="Observaciones"></textarea></div>
   <label class="ok w"><input id="p-ok" type="checkbox" required><span>Acepto entrar en el portafolio profesional de Te organizo la Feria: que guarden mis datos para ofrecerme trabajo en la Feria y en otros eventos, y que enseñen mi trabajo a posibles clientes, sin mi contacto. Puedo darme de baja cuando quiera. <a href="#privacidad">Privacidad</a></span></label>
   <div class="w"><button class="btn">Darme de alta</button></div>
 </form></div></section>
@@ -211,6 +221,13 @@ const ver=()=>{const h=location.hash.slice(1),v=vistas.includes(h)?h:'inicio';
 addEventListener('hashchange',ver);ver();
 $$('[data-a]').forEach(a=>a.onclick=e=>{e.preventDefault();$('#'+a.dataset.a).scrollIntoView({behavior:'smooth'})});
 
+/* Alta de proveedores: pide repertorio a los músicos y material a los técnicos. */
+{const f=$('#f-proveedor form'),ch=$$('.chips[data-n=Perfil] input',f),ver=()=>{const m=ch.filter(c=>c.checked).map(c=>c.value),t=m.some(v=>!/Grupo|DJ/.test(v)),mu=m.some(v=>/Grupo|DJ/.test(v))||!t;
+  $$('[data-para]',f).forEach(d=>{const si=d.dataset.para==='musica'?mu:t;d.hidden=!si;$$('input,select,textarea',d).forEach(i=>i.disabled=!si)})};
+ ch.forEach(c=>c.addEventListener('change',ver));f.addEventListener('reset',()=>setTimeout(ver));
+ const a=$('#p-min'),b=$('#p-ido'),cmp=()=>b.setCustomValidity(a.value&&b.value&&+b.value<+a.value?'El caché idóneo no puede ser menor que el mínimo':'');a.oninput=b.oninput=cmp;
+ ['#p-web','#p-web2'].forEach(s=>{const i=$(s);i.oninput=()=>i.setCustomValidity(!i.value.trim()||/^(https?:\/\/)?([\w-]+\.)+[a-z]{2,}(\/\S*)?$/i.test(i.value.trim())?'':'Pega el enlace completo, por ejemplo youtube.com/…')})}
+
 /* Cada envío se guarda en la base de datos. Si no se confirma, se avisa y queda WhatsApp como salida. */
 const API='https://api.teorganizolaferia.com/registro';
 const guardar=async o=>{const c=new AbortController(),t=setTimeout(()=>c.abort(),9000);
@@ -218,7 +235,9 @@ const guardar=async o=>{const c=new AbortController(),t=setTimeout(()=>c.abort()
 $$('form').forEach(f=>f.addEventListener('submit',async e=>{e.preventDefault();
   const q=$('.chips',f),i1=q&&$('input',q);if(i1&&!$('input:checked',q)){i1.setCustomValidity('Marca al menos una opción');i1.reportValidity();q.onchange=()=>i1.setCustomValidity('');return}
   const l=[f.dataset.t+' · Te organizo la Feria'],campos={};
-  $$('[data-n]',f).forEach(x=>{const v=x.matches('.chips')?$$('input:checked',x).map(i=>i.value).join(', '):x.value.trim();if(v){l.push(x.dataset.n+': '+v);campos[x.dataset.n]=v}});
+  $$('[data-n]',f).filter(x=>!x.disabled).forEach(x=>{const v=x.matches('.chips')?$$('input:checked',x).map(i=>i.value).join(', '):x.value.trim();if(v){l.push(x.dataset.n+': '+v);campos[x.dataset.n]=v}});
+  if(f.dataset.tipo==='proveedor'){const c=campos,u=(...n)=>n.filter(k=>c[k]).map(k=>k+': '+c[k]).join('\n');
+    c['Caché o tarifa']=`Mínimo ${c['Caché mínimo']} € · Idóneo ${c['Caché idóneo']} €, sin IVA`;c.Enlace=[c.Enlace,c['Otro enlace']].filter(Boolean).join(' · ');c['Descripción']=u('Componentes','Equipo de sonido propio','Repertorio','Equipo y experiencia','Observaciones')}
   const b=$('.w>button.btn',f),rot=b.textContent;b.disabled=true;b.textContent='Enviando…';
   const ok=await guardar({tipo:f.dataset.tipo,campos,acepta:$('.ok span',f).textContent.trim(),_honey:$('[name=_honey]',f).value});
   b.disabled=false;b.textContent=rot;

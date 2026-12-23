@@ -151,7 +151,7 @@ nav a:hover,nav a[aria-current]{background:var(--rojo2)}
   <li><h3>Te ofrecemos</h3><p>Enseñamos tu trabajo a las casetas y te tenemos en cuenta para otros eventos durante el año. Tu teléfono y tu correo no se publican.</p></li>
   <li><h3>Cierras con nosotros</h3><p>Si hay caseta para ti, te llamamos con día, hora y condiciones. Si actúas contratado, gestionamos tu alta en el régimen de artistas; si eres autónomo, facturas.</p></li>
 </ol><p style="margin-top:28px"><b>No es solo para la Feria.</b> Al apuntarte entras en nuestro portafolio profesional y podemos llamarte para otros trabajos en los que te necesitemos. Te das de baja cuando quieras: nos lo pides y te quitamos.</p></div></section>
-<section class="b" id="f-proveedor" style="background:#f6ead2"><div><h2>Apúntate como proveedor</h2><p>Cuanto más claro nos lo cuentes, más fácil es que una caseta te elija.</p>
+<section class="b" id="f-proveedor" style="background:#f6ead2"><div><h2>Apúntate como proveedor</h2><p><b>Apúntate solo por aquí, no por teléfono.</b> Si tienes dudas, escríbenos a <a href="mailto:hola@teorganizolaferia.com">hola@teorganizolaferia.com</a>. Cuanto más claro nos lo cuentes, más fácil es que una caseta te elija.</p>
 <form class="form" data-t="Alta de proveedor" data-tipo="proveedor"><input name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;min-height:0;padding:0">
   <fieldset class="w"><legend>¿Qué eres?</legend><div class="chips" data-n="Perfil" data-p="p-q" data-o="Grupo o solista|DJ|Empresa de sonido|Técnico de sonido|Iluminación"></div></fieldset>
   <div><label class="c" for="p-art">Nombre artístico o de la empresa</label><input id="p-art" data-n="Nombre artístico o empresa" autocomplete="organization" required></div>
@@ -202,7 +202,7 @@ nav a:hover,nav a[aria-current]{background:var(--rojo2)}
 <style>footer{background:var(--rojo2);color:#fff}footer .f{display:flex;flex-wrap:wrap;gap:18px 40px;justify-content:space-between;align-items:center}footer p{font-size:15px;margin:.3em 0}footer .logo{font-size:26px}</style>
 <div class="toldo"></div>
 <footer class="b"><div class="f"><div><a class="logo" href="#inicio">Te organiz<svg viewBox="0 0 40 52" aria-hidden="true"><use href="#faro"/></svg>&nbsp;la Feria</a><p>Música y sonido para tu caseta.</p></div>
-<div><a class="btn a" href="https://wa.me/34699652218">WhatsApp 699 65 22 18</a><p><a href="mailto:hola@teorganizolaferia.com">hola@teorganizolaferia.com</a></p><p><a href="#privacidad">Privacidad y créditos</a></p></div></div></footer>
+<div><a class="btn a" id="pie-wa" href="https://wa.me/34699652218">WhatsApp 699 65 22 18</a><p><a href="mailto:hola@teorganizolaferia.com">hola@teorganizolaferia.com</a></p><p><a href="#privacidad">Privacidad y créditos</a></p></div></div></footer>
 
 <script>
 {
@@ -215,7 +215,7 @@ $$('.chips').forEach(c=>c.innerHTML=(c.dataset.o||dias).split('|').map((o,i)=>`<
 
 const vistas=['inicio','caseta','proveedor','contacto','privacidad'];
 const ver=()=>{const h=location.hash.slice(1),v=vistas.includes(h)?h:'inicio';
-  vistas.forEach(x=>$('#v-'+x).hidden=x!==v);
+  vistas.forEach(x=>$('#v-'+x).hidden=x!==v);$('#pie-wa').hidden=v==='proveedor';
   $$('nav a').forEach(a=>a.getAttribute('href')==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   scrollTo(0,0)};
 addEventListener('hashchange',ver);ver();
@@ -245,8 +245,9 @@ $$('form').forEach(f=>f.addEventListener('submit',async e=>{e.preventDefault();
   const d=document.createElement('div');d.className='listo';d.tabIndex=-1;
   d.innerHTML=ok?'<h3>Recibido. Ya lo tenemos registrado</h3><p></p><a class="btn a" target="_blank" rel="noopener">Escribirnos también por WhatsApp</a>'
     :'<h3>No hemos podido guardarlo</h3><p>Lo que has escrito sigue en el formulario. Prueba otra vez o mándanoslo por WhatsApp.</p><pre></pre><a class="btn a" target="_blank" rel="noopener">Enviar por WhatsApp</a>';
-  if(ok){$('p',d).textContent={caseta:'Miramos tus días y te llamamos con una propuesta.',proveedor:'Ya formas parte de nuestro portafolio. Te llamamos cuando haya trabajo que encaje contigo.',contacto:'Te respondemos lo antes posible.'}[f.dataset.tipo];f.reset()}else $('pre',d).textContent=t;
+  if(ok){$('p',d).textContent={caseta:'Miramos tus días y te llamamos con una propuesta.',proveedor:'Ya formas parte de nuestro portafolio. Te llamamos cuando haya trabajo que encaje contigo. Si tienes dudas, escríbenos al correo.',contacto:'Te respondemos lo antes posible.'}[f.dataset.tipo];f.reset()}else $('pre',d).textContent=t;
   $('a',d).href='https://wa.me/34699652218?text='+encodeURIComponent(t);
+  if(f.dataset.tipo==='proveedor'){const a=$('a',d);a.removeAttribute('target');a.href='mailto:hola@teorganizolaferia.com?subject='+encodeURIComponent('Alta de proveedor')+(ok?'':'&body='+encodeURIComponent(t));a.textContent=ok?'Escribir al correo':'Enviar por correo';if(!ok)$('p',d).textContent='Lo que has escrito sigue en el formulario. Prueba otra vez o mándanoslo por correo.'}
   f.after(d);d.focus();d.scrollIntoView({block:'center'})}));
 }
 </script>
